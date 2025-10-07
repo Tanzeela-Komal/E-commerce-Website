@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EasyShop - Creative E-Commerce</title>
+<link rel="stylesheet" href="style.css">
+<!-- Google Fonts for Typography -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Particle background -->
+<canvas id="particles"></canvas>
+
+<header>
+    <div class="logo">EasyShop</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Side Buttons -->
+<div class="side-buttons">
+    <button onclick="scrollToSection('home')">Home</button>
+    <button onclick="scrollToSection('products')">Products</button>
+    <button onclick="scrollToSection('offers')">Offers</button>
+    <button onclick="scrollToSection('contact')">Contact</button>
+</div>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <h1 class="hero-text">Welcome to EasyShop</h1>
+    <p class="hero-subtext">Discover amazing products with special offers!</p>
+    <button onclick="scrollToSection('products')" class="shop-now-btn">Shop Now</button>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1620625515032-6ed0c1790c75?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 1">
+            <h3>Headphones</h3>
+            <p>$49.99</p>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1511370235399-1802cae1d32f?q=80&w=1155&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 2">
+            <h3>Sneakers</h3>
+            <p>$59.99</p>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://plus.unsplash.com/premium_photo-1682125779534-76c5debea767?q=80&w=831&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 3">
+            <h3>Watch</h3>
+            <p>$39.99</p>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 4">
+            <h3>Lamp</h3>
+            <p>$29.99</p>
+            <button class="buy-btn">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Offers Section -->
+<section id="offers" class="offers">
+    <h2 class="offer-title">Special Offers</h2>
+    <div class="offer-grid">
+        <div class="offer-card">
+            <h3>20% Off on Product 1</h3>
+        </div>
+        <div class="offer-card">
+            <h3>Buy 1 Get 1 Free on Product 2</h3>
+        </div>
+        <div class="offer-card">
+            <h3>Limited Time Discount on Product 3</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <div class="input-group">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="input-group">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="input-group">
+            <i class="fa-solid fa-message"></i>
+            <textarea placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 EasyShop. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
